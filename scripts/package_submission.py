@@ -6,17 +6,17 @@ import zipfile
 ROOT=Path(__file__).resolve().parents[1]
 TOP=['.gitattributes','README.md','TEAMS.md','AGENTS.md','canvas.md','spec.md','CHECKPOINTS.md','run.py',
      'requirements.txt','requirements-artifacts.txt','.env.example','demo-slides.pdf']
-DIRS=['codebase','eval','cost','traces','scripts','tests','docs','checkpoints','validation','slides','media']
+DIRS=['codebase','eval','cost','traces','scripts','tests','docs','slides','media']
 
 def sources():
     files=[ROOT/n for n in TOP]
     for directory in DIRS:
         files.extend(p for p in (ROOT/directory).rglob('*') if p.is_file() and '__pycache__' not in p.parts
-                     and p.suffix not in ('.pyc','.log') and p.name!='connect-model.md~')
+                     and p.suffix not in ('.pyc','.log') and p.name not in ('connect-model.md~','build_docs.py'))
     files.extend((ROOT/'data/snapshots').glob('*.json'))
     files.append(ROOT/'data/DATA_CARD.md')
     files.extend(ROOT/'evidence'/n for n in ['summary.md','hypothesis.md','data-mining.md','protocol.md','stats.json','examples.csv'])
-    files.extend(ROOT/'reflection'/n for n in ['README.md','do-minh-hoang.md'])
+    files.append(ROOT/'reflection/do-minh-hoang.md')
     return sorted(set(files))
 
 def main():
@@ -26,6 +26,14 @@ def main():
         rel=p.relative_to(ROOT)
         if p.name=='.env' or 'preclass' in rel.parts or 'training-ops' in rel.parts:raise SystemExit('Unsafe file: '+str(rel))
     folder=ROOT/'dist/submission';folder.mkdir(parents=True,exist_ok=True)
+    previous=folder/'MANIFEST.json'
+    if previous.is_file():
+        old=json.loads(previous.read_text(encoding='utf-8'))
+        current={p.relative_to(ROOT).as_posix() for p in files}
+        for name in old.keys()-current:
+            obsolete=(folder/name).resolve()
+            if not obsolete.is_relative_to(folder.resolve()):raise SystemExit('Unsafe stale path: '+name)
+            if obsolete.is_file():obsolete.unlink()
     manifest={}
     for src in files:
         rel=src.relative_to(ROOT);dest=folder/rel;dest.parent.mkdir(parents=True,exist_ok=True)

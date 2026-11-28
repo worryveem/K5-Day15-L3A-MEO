@@ -1,15 +1,35 @@
-# Cách khai thác và tái lập
+# Đào data — cách đếm và kết quả
 
-Đọc README, dictionary cột và mẫu trước khi đếm; có thống kê thăm dò trước protocol.
-Sau đó thực hiện đúng protocol.md với scripts/mine_evidence.py. Không thay cách lọc để số đẹp hơn.
+## 1. Cách đếm
 
-Một dòng answers là một lần trả lời, không phải một người. Giữ first attempt có nhãn đúng/sai
-và lesson/KC, bỏ ô trống khỏi mẫu số. Khi gom KC: n đếm người khác nhau, wrong đếm người
-có ít nhất một câu sai; không cộng wrong của nhiều KC để suy ra số người toàn bộ.
+Data BTC pre-class từ 05/11 đến 25/11/2026: `answers.csv`, `events.csv`, `learners.csv`.
+Đã xem schema, từ điển cột và mẫu trước khi viết `evidence/protocol.md`.
+Script tái lập: `python scripts/mine_evidence.py --data-dir PATH_TO_BTC_PRECLASS`.
 
-105 KC đủ mẫu, thuộc 12 ngày có dữ liệu phù hợp, được xuất thành 12 snapshot tổng hợp.
-Không có Day12 trong các snapshot đủ điều kiện; đây là thiếu dữ liệu phù hợp, không phải cả lớp không học.
-Đường dẫn tuyệt đối không đưa vào kết quả. Source id dạng AGG:dayNN:kc_code trỏ về snapshot.
+Giữ `lan_thu=1`, `was_correct` thuộc `True/False`, có `lesson_id` và `kc_code`.
+Mẫu số tỷ lệ câu sai là số câu đủ điều kiện, không phải số người hay toàn bộ tài khoản.
+Theo KC: `n` là số người khác nhau có câu hợp lệ; `wrong` là số người có ít nhất một câu sai.
+Không cộng số người qua nhiều KC; không coi ô trống là sai.
 
-Chạy lại cần data BTC do người chấm cung cấp; gói công khai chỉ có aggregate, 5 ví dụ, protocol,
-checksum và script. Không thể tái dựng bản data gốc từ gói nộp và không cố xác định danh tính.
+## 2. Kết quả
+
+| Đếm gì | x/N | % |
+|---|---:|---:|
+| Câu lần đầu sai | 424/2.478 | 17,11% |
+| Người có ít nhất một câu sai | 73/123 | 59,35% |
+| Người có hoạt động | 436/721 | 60,47% |
+
+Có 18 lần làm lại thuộc 9 người; 1.260 lượt chat nhưng không có câu chữ.
+105 KC đủ mẫu `n>=5`, thuộc 12 ngày, được xuất thành snapshot tổng hợp.
+
+## 3. Năm ví dụ nguyên văn
+
+Các dòng A00012, A00027, A00031, A00049, A00052: xem bảng cột gốc tại
+`evidence/summary.md` và `evidence/examples.csv`; đã bỏ mã học viên.
+
+## 4. Giới hạn
+
+Data thể hiện hành vi, không giải thích nguyên nhân. Không có nội dung câu trả lời/chat,
+không đo được thời gian coach mất và không suy rộng tỷ lệ mẫu ra toàn khoá.
+Chưa phỏng vấn hoặc khảo sát để kiểm lại. Gói nộp chỉ giữ aggregate, 5 ví dụ và checksum;
+người chạy lại script cần có bộ data BTC.

@@ -6,9 +6,9 @@ Ngày làm 28/11/2026, sau CP4. Chưa có biên nhận CP1–CP4; không ghi lù
 ## §0. Hiện tại việc này diễn ra thế nào
 
 Theo README data BTC: người học mở bài, xem video, trả lời câu hỏi, thực hành và nhắn AI;
-hệ thống xuất answers/events. Nguồn: README data/preclass trong bộ đề.
+hệ thống xuất answers/events. Nguồn: README `data/preclass/` trong bộ đề BTC.
 Luồng coach tự mở bảng, gom nội dung rồi chọn ôn là **giả thuyết chưa quan sát trực tiếp**.
-Công cụ coach hiện dùng và ảnh tài khoản: chưa kiểm, không dựng ảnh giả.
+Công cụ coach hiện dùng và ảnh tài khoản: chưa kiểm.
 
 ## §1. Người dùng & bằng chứng
 
@@ -112,10 +112,12 @@ Chưa đạt 80%; người thứ hai chấm 5 output chưa làm. eval/README.md 
 
 ## §8. Chi phí khi dùng thật
 
-50 phiên simulate-1.csv, seed42, v3. Tỷ lệ đạt 75% lấy run-3 (lượt bổ sung sau CP4).
-Qwen local không tính tiền API token; chưa gồm điện/máy/duyệt. Ba kịch bản 2/8/16 coach tự ước tính.
-Hai mức cloud thay giá trên token Qwen; chưa chạy cloud, không khẳng định rate75% cho cloud.
-cost/cost-estimate.md có bảng và nguồn giá/ngày xem. Kết luận ITERATE, chưa xác nhận ROI.
+50 phiên `simulate-1.csv`, seed 42, đo token trên Qwen local cấu hình v3.
+Bảng chính trong `cost/cost-estimate.md` dùng tỷ lệ lượt 2 là 6/24 (25%), cùng model;
+bảng tự sinh/slide dùng lượt bổ sung 3 là 18/24 (75%), được ghi riêng.
+Ba kịch bản 2/8/16 coach và persona 4/8/16 lượt/tháng là tự ước tính.
+Hai mức giá cloud có link/ngày xem, chỉ là quy đổi đơn giá trên token Qwen, chưa chạy cloud.
+So impact 80 phút/coach/tháng tự ước tính: kết luận ITERATE.
 
 ## §9. Rủi ro & an toàn
 
@@ -129,7 +131,7 @@ Hai ca tấn công chỉ chứng minh chặn input theo contract, chưa là ki�
 Nhân sự: Đỗ Minh Hoàng (2A202603554), đội trưởng/thành viên duy nhất theo yêu cầu.
 Ngoại lệ làm cá nhân so với nhóm 3–5 trong bộ đề chưa được BTC xác nhận.
 Codex hỗ trợ code, khai thác data, benchmark, báo cáo, slide/video; người học phải tự đọc/giải thích,
-review 5 output và tự viết reflection. docs/ai-usage.md.
+đọc nội dung trước khi demo. Dùng AI: `docs/ai-usage.md`; reflection: `reflection/do-minh-hoang.md`.
 
 | Thời điểm UTC+7 | Thay đổi | Vì sao |
 |---|---|---|
@@ -139,5 +141,6 @@ review 5 output và tự viết reflection. docs/ai-usage.md.
 | run-2@20261128-163911 | v2, grammar và phần trăm | Sửa lỗi hình thức, vẫn 6/24 |
 | run-3@20261128-164112 | v3 code xếp hạng, AI chọn can thiệp | Tránh index sai, 18/24; giữ mọi lượt cũ |
 | 28/11 sau các lượt trên | 50 phiên mô phỏng, báo cáo và PDF/video | Chuẩn bị gói nộp cuối; chưa có phản hồi demo |
+| 28/11 — rà soát hồ sơ | Sửa Canvas đúng 7 dòng, bổ sung bảng chi phí theo tỷ lệ lượt 2, rút gọn tài liệu theo mẫu | Đối chiếu starter-repo và rubric; giữ nguyên benchmark, metric và mọi lượt đã chạy |
 
 Không có thay đổi nào được nhận là đã hoàn tất trước CP4. Tất cả phải xem là bổ sung muộn.

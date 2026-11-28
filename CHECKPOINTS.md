@@ -1,36 +1,34 @@
-# Trạng thái checkpoint — trung thực theo bằng chứng
+# Đối chiếu hồ sơ cần nộp
 
-Đây là bài được chuẩn bị ngày 28/11/2026 sau 16:30 UTC+7, khi cả 4 hạn checkpoint đã qua.
-Không có biên nhận nộp form; tạo file không đồng nghĩa đã nộp. Hạn repo cuối trong đề là23:59.
+## File Markdown theo yêu cầu
 
-| Mốc | Đã làm local | Còn thiếu để hoàn tất thật |
+| File | Nội dung | Trạng thái |
 |---|---|---|
-| CP1 | Repo đích, Track A, bài toán, lát cắt, Canvas 7 | Đã điền Đỗ Minh Hoàng; ngoại lệ làm cá nhân và biên nhận đúng hạn chưa có |
-| CP2 | Spec+sơ đồ,24 câu,4 metric,data card,luồng fake/thật | Không có khóa metric đúng hạn CP2; không được lùi timestamp |
-| CP3 | Bằng chứng data,5 ví dụ,24 câu,AI thật,lượt1,video local | Upload video/link công khai,biên nhận form; quá hạn |
-| CP4 | 3 lượt,50 phiên,chi phí,PDF8 trang,video backup | Phòng/zone,demo thật,link video,form; quá hạn |
-| Cuối ngày | Gói nộp sạch, changelog, reflection soạn từ phiên làm việc | Học viên đọc/xác nhận reflection; người thứ hai chấm 5 output |
+| `TEAMS.md` | Tên nhóm, lớp, track, repo, người và phần việc | Đã điền Hoàng; làm cá nhân theo yêu cầu, khác quy mô 3–5 của đề |
+| `canvas.md` | Đúng 7 dòng mẫu và cập nhật CP2 | Đã đủ; sửa dòng 6 mức tự động và dòng 7 phân công có tên |
+| `spec.md` | §0–§10, impact 3 hướng, sơ đồ, rủi ro, chuẩn đạt, chi phí, changelog | Có nội dung; phòng/zone chưa có, luồng coach thực tế chưa kiểm |
+| `evidence/hypothesis.md` | Giả thuyết, cách giải thích khác, nguồn, dấu hiệu kiểm | Đã ghi; không có bản giả thuyết/ngưỡng lưu trước khi xem data |
+| `evidence/data-mining.md`, `evidence/summary.md` | Cách lọc, x/N/%, 5 ví dụ, kết luận | Đã có; nguồn chính là đào dữ liệu |
+| `data/DATA_CARD.md` | Nguồn, xử lý, số dòng, phiên bản, synthetic/seed, giới hạn | Đã có; chưa có người kiểm tay độc lập fixture |
+| `eval/README.md`, `eval/report.md` | Bộ thử, metric, bảng lượt chạy, ≥3 lỗi, cải tiến | Đã có; thiếu kết quả người thứ hai chấm 5 output |
+| `cost/cost-estimate.md` | Persona, 50 phiên, 3 kịch bản, ≥2 mức giá, chi phí/task, so impact | Đã có; bảng chính dùng rate lượt 2, quy mô và tần suất ghi tự ước tính |
+| `docs/ai-usage.md` | 2–3 dòng dùng AI | Đã có |
+| `reflection/do-minh-hoang.md` | Đúng 3 câu hỏi, mỗi câu 3–6 dòng | Đã có |
+| `README.md` | Bài làm, lệnh chạy, phần thật/giả, link tài liệu | Đã có |
 
-## Bảy hạng mục
+## Phần chưa hoàn tất theo đề
 
-- [x] Bằng chứng pain từ data và5 ví dụ; chỉ khẳng định tín hiệu trong mẫu.
-- [x] Bảng impact3 hướng; thời gian/quy mô coach ghi tự ước tính, chưa xác thực.
-- [x] Spec và sơ đồ, công cụ, quyền/người duyệt, nguyên tắc G10.
-- [x] Prototype gọi Qwen thật, eval/simulate chạy được, trace usage.
-- [x] Benchmark24 câu,metric4,3 lượt; chất lượng75% CHƯA đạt80%; review người thứ hai còn thiếu.
-- [x] Mô phỏng50 phiên,3 persona,3 quy mô;2 mức giá cloud chỉ là proxy.
-- [x] PDF vàvideo local; demo trực tiếp/upload chưa thực hiện.
-- [ ] Bonus2 người ngoài nhóm dùng thử: chưa có, không bịa log.
+- `eval/README.md`: cần người thứ hai chấm độc lập 5 output và ghi mức khớp, yêu cầu ≥4/5.
+- Video hiện là bản dựng transcript gọi AI thật; chưa có video quay thao tác thật 30 giây và link YouTube/Drive như guide 3.4.
+- CP4 cần phòng/zone và demo thực tế. Chưa có biên nhận nộp form CP1–CP4.
+- Metric được khóa lúc 16:37 ngày 28/11, sau hạn CP2; các lượt chạy đều sau CP4. Không thể bổ sung bằng cách sửa timestamp.
+- Học viên làm một người; đề yêu cầu nhóm 3–5. Nội dung này giữ đúng thông tin đã cung cấp.
 
-## Việc cần nhóm cung cấp/thực hiện
+Đạt 75% thấp hơn ngưỡng 80% là kết quả đánh giá, không phải thiếu file báo cáo;
+đề cho phép kết quả thấp nếu ghi trung thực. Kết luận bài hiện tại: ITERATE.
 
-1. Đã điền Đỗ Minh Hoàng (2A202603554), đội trưởng duy nhất; ngoại lệ quy mô nhóm cần BTC xem xét.
-2. Coach/người thứ hai chấm độc lập5 output, ghi kết quả thật vào eval/README.md.
-3. Đọc/xác nhận reflection/do-minh-hoang.md soạn từ phiên làm việc; không nhận là đã hiểu bài khi chưa tự kiểm.
-4. Cung cấp phòng/zone và link form BTC; file đề hiện để trống link form. Nộp muộn theo hướng dẫn BTC.
-5. Video sẽ có bản public trong nhánh GitHub nộp bài. Nếu BTC yêu cầu đúng nền tảng YouTube/Drive,
-   học viên cần upload và bổ sung link; phiên này chưa upload lên hai dịch vụ đó.
+## Không cần điền cho hướng đang làm
 
-Các bản nội dung để nhập form ở checkpoints/CP1.md đến CP4.md. Chưa gửi tin cho coach/người khác.
-Gói public: dist/K5-Day15-L3A-MEO-submission.zip (không data gốc, .env hay runtime).
-Link nhánh, slide và video: docs/submission-links.md; chỉ được nhận là đã public sau khi push thành công.
+Không điền phỏng vấn và khảo sát vì đã chọn nguồn đào dữ liệu. Không điền `validation/log.md`
+vì người dùng thử là bonus và chưa thực hiện. Không bổ sung held-out, hiệu chuẩn LLM judge,
+chạy lặp 3 lần hay ước tính điện/hosting vì đó là phần mở rộng không bắt buộc.

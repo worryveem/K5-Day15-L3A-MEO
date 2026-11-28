@@ -1,7 +1,7 @@
 # Bằng chứng pain — tín hiệu từ data thật
 
 Nguồn BTC: pre-class từ 05/11 đến 25/11/2026. Data gốc giữ ngoài gói nộp.
-Phân tích ngày 28/11/2026, sau hạn checkpoint; không có phỏng vấn hay khảo sát giả.
+Phân tích ngày 28/11/2026. Nguồn đã dùng: đào dữ liệu; chưa dùng phỏng vấn hoặc khảo sát.
 
 | Chỉ số | x/N | Tỷ lệ | Mẫu số |
 |---|---:|---:|---|

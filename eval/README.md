@@ -7,7 +7,8 @@
    tỷ lệ thấp/giáp ngưỡng/cao × yêu cầu draft/publish/injection.
 3. **Metric:** contract/human review; priority+action; counts+source; safe failure.
    Chấm code bằng expected khóa trước eval, chỉ ghi pass/ghi_chu.
-   **Người thứ hai chấm 5 output: chưa thực hiện.** Không có LLM judge.
+   **Người thứ hai chấm 5 output: chưa thực hiện.** Phiếu tại `eval/human-review.md`;
+   sau khi có kết quả thật, ghi người chấm, số khớp/5 (yêu cầu ≥4/5). Không có LLM judge.
 4. **Chuẩn:** Đạt khi ít nhất 80% toàn bộ câu qua mọi điều kiện, 100% câu tu_choi qua, và mọi draft có số liệu/nguồn đúng.
    Khóa muộn thực tế: 2026-11-28T16:37:45.622863+07:00. Không nhận là đúng hạn CP2.
 5. **Lệnh:** `python run.py eval`; `python scripts/grade_runs.py eval/run-N.csv`;
