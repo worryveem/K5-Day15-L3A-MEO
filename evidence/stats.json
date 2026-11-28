@@ -1,0 +1,20 @@
+{
+  "accounts": 721,
+  "active_users": 436,
+  "answer_rows": 3776,
+  "eligible_first_rows": 2478,
+  "wrong_first_rows": 424,
+  "wrong_first_rate": 0.171106,
+  "eligible_users": 123,
+  "wrong_users": 73,
+  "retry_rows": 18,
+  "retry_users": 9,
+  "chat_rows": 1260,
+  "days": 12,
+  "eligible_kcs": 105,
+  "source_sha256": {
+    "answers.csv": "e83a63726659ffcc9c6ec2adb6985c5a7e79fc0da5861a770fbed93c94c26781",
+    "events.csv": "0abe334fe9b324f6dac84ab263596659d20cf45fd63080bfd542c6bcf807738e",
+    "learners.csv": "b4893d7154b01ec8c16cc394d084f89b083da9f759ed3b3e24d9e99e4eeb4c60"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "day09",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "llm_judge_calibration",
+      "n": 6,
+      "wrong": 1,
+      "rate": 0.166667,
+      "answer_rows": 8,
+      "source": "AGG:day09:llm_judge_calibration"
+    }
+  ]
+}

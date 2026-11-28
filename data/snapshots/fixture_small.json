@@ -1,0 +1,13 @@
+{
+  "id": "fixture_small",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "concept",
+      "n": 4,
+      "wrong": 4,
+      "source": "SYN:small:concept"
+    }
+  ]
+}

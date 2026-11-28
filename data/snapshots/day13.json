@@ -1,0 +1,16 @@
+{
+  "id": "day13",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "cost_lever_sensitivity",
+      "n": 5,
+      "wrong": 1,
+      "rate": 0.2,
+      "answer_rows": 5,
+      "source": "AGG:day13:cost_lever_sensitivity"
+    }
+  ]
+}

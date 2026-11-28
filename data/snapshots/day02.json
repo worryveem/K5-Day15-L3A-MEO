@@ -1,0 +1,96 @@
+{
+  "id": "day02",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "complete_ai_problem_statement",
+      "n": 23,
+      "wrong": 8,
+      "rate": 0.347826,
+      "answer_rows": 23,
+      "source": "AGG:day02:complete_ai_problem_statement"
+    },
+    {
+      "kc_code": "construct_eval_plan",
+      "n": 23,
+      "wrong": 7,
+      "rate": 0.304348,
+      "answer_rows": 23,
+      "source": "AGG:day02:construct_eval_plan"
+    },
+    {
+      "kc_code": "define_scope_boundary_and_hitl",
+      "n": 24,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 24,
+      "source": "AGG:day02:define_scope_boundary_and_hitl"
+    },
+    {
+      "kc_code": "design_ai_failure_resilience",
+      "n": 23,
+      "wrong": 1,
+      "rate": 0.043478,
+      "answer_rows": 23,
+      "source": "AGG:day02:design_ai_failure_resilience"
+    },
+    {
+      "kc_code": "double_diamond_problem_discovery",
+      "n": 25,
+      "wrong": 4,
+      "rate": 0.16,
+      "answer_rows": 25,
+      "source": "AGG:day02:double_diamond_problem_discovery"
+    },
+    {
+      "kc_code": "evaluate_ai_fit_and_alternatives",
+      "n": 25,
+      "wrong": 4,
+      "rate": 0.16,
+      "answer_rows": 25,
+      "source": "AGG:day02:evaluate_ai_fit_and_alternatives"
+    },
+    {
+      "kc_code": "make_go_not_yet_no_go_decision",
+      "n": 24,
+      "wrong": 6,
+      "rate": 0.25,
+      "answer_rows": 46,
+      "source": "AGG:day02:make_go_not_yet_no_go_decision"
+    },
+    {
+      "kc_code": "output_input_metric_design",
+      "n": 25,
+      "wrong": 4,
+      "rate": 0.16,
+      "answer_rows": 25,
+      "source": "AGG:day02:output_input_metric_design"
+    },
+    {
+      "kc_code": "problem_first_discovery",
+      "n": 25,
+      "wrong": 1,
+      "rate": 0.04,
+      "answer_rows": 25,
+      "source": "AGG:day02:problem_first_discovery"
+    },
+    {
+      "kc_code": "quantify_pain_baseline_target_measurement",
+      "n": 25,
+      "wrong": 3,
+      "rate": 0.12,
+      "answer_rows": 25,
+      "source": "AGG:day02:quantify_pain_baseline_target_measurement"
+    },
+    {
+      "kc_code": "select_rule_workflow_agent_level",
+      "n": 31,
+      "wrong": 13,
+      "rate": 0.419355,
+      "answer_rows": 56,
+      "source": "AGG:day02:select_rule_workflow_agent_level"
+    }
+  ]
+}

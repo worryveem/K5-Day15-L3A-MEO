@@ -1,0 +1,104 @@
+{
+  "id": "day03",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "agent_architecture_components",
+      "n": 20,
+      "wrong": 4,
+      "rate": 0.2,
+      "answer_rows": 20,
+      "source": "AGG:day03:agent_architecture_components"
+    },
+    {
+      "kc_code": "agent_boundary_condition",
+      "n": 23,
+      "wrong": 2,
+      "rate": 0.086957,
+      "answer_rows": 23,
+      "source": "AGG:day03:agent_boundary_condition"
+    },
+    {
+      "kc_code": "agent_cost_accuracy_tradeoff",
+      "n": 17,
+      "wrong": 2,
+      "rate": 0.117647,
+      "answer_rows": 17,
+      "source": "AGG:day03:agent_cost_accuracy_tradeoff"
+    },
+    {
+      "kc_code": "agent_loop_guardrails",
+      "n": 17,
+      "wrong": 4,
+      "rate": 0.235294,
+      "answer_rows": 17,
+      "source": "AGG:day03:agent_loop_guardrails"
+    },
+    {
+      "kc_code": "agentic_fit_criteria",
+      "n": 21,
+      "wrong": 4,
+      "rate": 0.190476,
+      "answer_rows": 21,
+      "source": "AGG:day03:agentic_fit_criteria"
+    },
+    {
+      "kc_code": "agentic_fit_scoring_decision",
+      "n": 31,
+      "wrong": 12,
+      "rate": 0.387097,
+      "answer_rows": 45,
+      "source": "AGG:day03:agentic_fit_scoring_decision"
+    },
+    {
+      "kc_code": "ai_system_spectrum_classification",
+      "n": 24,
+      "wrong": 4,
+      "rate": 0.166667,
+      "answer_rows": 24,
+      "source": "AGG:day03:ai_system_spectrum_classification"
+    },
+    {
+      "kc_code": "hybrid_chatbot_agent_routing",
+      "n": 17,
+      "wrong": 2,
+      "rate": 0.117647,
+      "answer_rows": 17,
+      "source": "AGG:day03:hybrid_chatbot_agent_routing"
+    },
+    {
+      "kc_code": "react_reasoning_acting_pattern",
+      "n": 18,
+      "wrong": 9,
+      "rate": 0.5,
+      "answer_rows": 18,
+      "source": "AGG:day03:react_reasoning_acting_pattern"
+    },
+    {
+      "kc_code": "react_trace_interpretation",
+      "n": 28,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 64,
+      "source": "AGG:day03:react_trace_interpretation"
+    },
+    {
+      "kc_code": "trace_based_agent_evaluation",
+      "n": 17,
+      "wrong": 6,
+      "rate": 0.352941,
+      "answer_rows": 17,
+      "source": "AGG:day03:trace_based_agent_evaluation"
+    },
+    {
+      "kc_code": "well_defined_tool_specification",
+      "n": 18,
+      "wrong": 3,
+      "rate": 0.166667,
+      "answer_rows": 18,
+      "source": "AGG:day03:well_defined_tool_specification"
+    }
+  ]
+}

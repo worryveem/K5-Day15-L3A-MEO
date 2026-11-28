@@ -1,0 +1,104 @@
+{
+  "id": "day08",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "agent_shape_selection",
+      "n": 22,
+      "wrong": 2,
+      "rate": 0.090909,
+      "answer_rows": 31,
+      "source": "AGG:day08:agent_shape_selection"
+    },
+    {
+      "kc_code": "checkpoint_resume_semantics",
+      "n": 10,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 10,
+      "source": "AGG:day08:checkpoint_resume_semantics"
+    },
+    {
+      "kc_code": "crash_safe_side_effects",
+      "n": 16,
+      "wrong": 2,
+      "rate": 0.125,
+      "answer_rows": 20,
+      "source": "AGG:day08:crash_safe_side_effects"
+    },
+    {
+      "kc_code": "gate_before_side_effect",
+      "n": 12,
+      "wrong": 2,
+      "rate": 0.166667,
+      "answer_rows": 12,
+      "source": "AGG:day08:gate_before_side_effect"
+    },
+    {
+      "kc_code": "implicit_decisions_shared_context",
+      "n": 11,
+      "wrong": 1,
+      "rate": 0.090909,
+      "answer_rows": 11,
+      "source": "AGG:day08:implicit_decisions_shared_context"
+    },
+    {
+      "kc_code": "multi_agent_fit_signals",
+      "n": 12,
+      "wrong": 1,
+      "rate": 0.083333,
+      "answer_rows": 12,
+      "source": "AGG:day08:multi_agent_fit_signals"
+    },
+    {
+      "kc_code": "multi_agent_task_type_evidence",
+      "n": 10,
+      "wrong": 1,
+      "rate": 0.1,
+      "answer_rows": 10,
+      "source": "AGG:day08:multi_agent_task_type_evidence"
+    },
+    {
+      "kc_code": "multi_agent_token_cost",
+      "n": 10,
+      "wrong": 4,
+      "rate": 0.4,
+      "answer_rows": 10,
+      "source": "AGG:day08:multi_agent_token_cost"
+    },
+    {
+      "kc_code": "simplest_solution_first",
+      "n": 13,
+      "wrong": 1,
+      "rate": 0.076923,
+      "answer_rows": 13,
+      "source": "AGG:day08:simplest_solution_first"
+    },
+    {
+      "kc_code": "task_handoff_contract",
+      "n": 11,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 11,
+      "source": "AGG:day08:task_handoff_contract"
+    },
+    {
+      "kc_code": "workflow_pattern_selection",
+      "n": 12,
+      "wrong": 3,
+      "rate": 0.25,
+      "answer_rows": 12,
+      "source": "AGG:day08:workflow_pattern_selection"
+    },
+    {
+      "kc_code": "workflow_vs_agent_control",
+      "n": 14,
+      "wrong": 3,
+      "rate": 0.214286,
+      "answer_rows": 14,
+      "source": "AGG:day08:workflow_vs_agent_control"
+    }
+  ]
+}

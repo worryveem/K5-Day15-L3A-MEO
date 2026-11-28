@@ -1,0 +1,112 @@
+{
+  "id": "day04",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "context_window_management",
+      "n": 26,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 26,
+      "source": "AGG:day04:context_window_management"
+    },
+    {
+      "kc_code": "cot_task_fit",
+      "n": 27,
+      "wrong": 11,
+      "rate": 0.407407,
+      "answer_rows": 27,
+      "source": "AGG:day04:cot_task_fit"
+    },
+    {
+      "kc_code": "memory_injection",
+      "n": 26,
+      "wrong": 3,
+      "rate": 0.115385,
+      "answer_rows": 26,
+      "source": "AGG:day04:memory_injection"
+    },
+    {
+      "kc_code": "prompt_evaluation_versioning",
+      "n": 26,
+      "wrong": 4,
+      "rate": 0.153846,
+      "answer_rows": 26,
+      "source": "AGG:day04:prompt_evaluation_versioning"
+    },
+    {
+      "kc_code": "prompt_quality_specificity",
+      "n": 27,
+      "wrong": 1,
+      "rate": 0.037037,
+      "answer_rows": 27,
+      "source": "AGG:day04:prompt_quality_specificity"
+    },
+    {
+      "kc_code": "prompt_scope_types",
+      "n": 27,
+      "wrong": 5,
+      "rate": 0.185185,
+      "answer_rows": 27,
+      "source": "AGG:day04:prompt_scope_types"
+    },
+    {
+      "kc_code": "reliable_tool_design_principles",
+      "n": 23,
+      "wrong": 3,
+      "rate": 0.130435,
+      "answer_rows": 26,
+      "source": "AGG:day04:reliable_tool_design_principles"
+    },
+    {
+      "kc_code": "structured_prompting",
+      "n": 26,
+      "wrong": 2,
+      "rate": 0.076923,
+      "answer_rows": 26,
+      "source": "AGG:day04:structured_prompting"
+    },
+    {
+      "kc_code": "system_prompt_antipatterns",
+      "n": 38,
+      "wrong": 5,
+      "rate": 0.131579,
+      "answer_rows": 66,
+      "source": "AGG:day04:system_prompt_antipatterns"
+    },
+    {
+      "kc_code": "system_prompt_contract",
+      "n": 27,
+      "wrong": 9,
+      "rate": 0.333333,
+      "answer_rows": 27,
+      "source": "AGG:day04:system_prompt_contract"
+    },
+    {
+      "kc_code": "tool_calling_flow",
+      "n": 26,
+      "wrong": 6,
+      "rate": 0.230769,
+      "answer_rows": 26,
+      "source": "AGG:day04:tool_calling_flow"
+    },
+    {
+      "kc_code": "tool_granularity",
+      "n": 25,
+      "wrong": 3,
+      "rate": 0.12,
+      "answer_rows": 25,
+      "source": "AGG:day04:tool_granularity"
+    },
+    {
+      "kc_code": "zero_one_few_shot_selection",
+      "n": 27,
+      "wrong": 6,
+      "rate": 0.222222,
+      "answer_rows": 27,
+      "source": "AGG:day04:zero_one_few_shot_selection"
+    }
+  ]
+}

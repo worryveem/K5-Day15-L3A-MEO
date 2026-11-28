@@ -1,0 +1,104 @@
+{
+  "id": "day07",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "chunk_context_before_indexing",
+      "n": 11,
+      "wrong": 1,
+      "rate": 0.090909,
+      "answer_rows": 19,
+      "source": "AGG:day07:chunk_context_before_indexing"
+    },
+    {
+      "kc_code": "chunk_size_tradeoff",
+      "n": 11,
+      "wrong": 2,
+      "rate": 0.181818,
+      "answer_rows": 11,
+      "source": "AGG:day07:chunk_size_tradeoff"
+    },
+    {
+      "kc_code": "context_budget_allocation",
+      "n": 12,
+      "wrong": 1,
+      "rate": 0.083333,
+      "answer_rows": 16,
+      "source": "AGG:day07:context_budget_allocation"
+    },
+    {
+      "kc_code": "context_packaging_zones",
+      "n": 10,
+      "wrong": 1,
+      "rate": 0.1,
+      "answer_rows": 10,
+      "source": "AGG:day07:context_packaging_zones"
+    },
+    {
+      "kc_code": "context_window_contents",
+      "n": 11,
+      "wrong": 2,
+      "rate": 0.181818,
+      "answer_rows": 11,
+      "source": "AGG:day07:context_window_contents"
+    },
+    {
+      "kc_code": "long_session_context_management",
+      "n": 10,
+      "wrong": 1,
+      "rate": 0.1,
+      "answer_rows": 10,
+      "source": "AGG:day07:long_session_context_management"
+    },
+    {
+      "kc_code": "memory_supersession_policy",
+      "n": 10,
+      "wrong": 3,
+      "rate": 0.3,
+      "answer_rows": 10,
+      "source": "AGG:day07:memory_supersession_policy"
+    },
+    {
+      "kc_code": "rag_failure_diagnosis_from_log",
+      "n": 10,
+      "wrong": 1,
+      "rate": 0.1,
+      "answer_rows": 10,
+      "source": "AGG:day07:rag_failure_diagnosis_from_log"
+    },
+    {
+      "kc_code": "recall_at_k_measurement",
+      "n": 10,
+      "wrong": 3,
+      "rate": 0.3,
+      "answer_rows": 10,
+      "source": "AGG:day07:recall_at_k_measurement"
+    },
+    {
+      "kc_code": "retrieval_pipeline_order",
+      "n": 10,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 10,
+      "source": "AGG:day07:retrieval_pipeline_order"
+    },
+    {
+      "kc_code": "skill_progressive_disclosure",
+      "n": 10,
+      "wrong": 5,
+      "rate": 0.5,
+      "answer_rows": 10,
+      "source": "AGG:day07:skill_progressive_disclosure"
+    },
+    {
+      "kc_code": "tool_definition_context_cost",
+      "n": 10,
+      "wrong": 6,
+      "rate": 0.6,
+      "answer_rows": 10,
+      "source": "AGG:day07:tool_definition_context_cost"
+    }
+  ]
+}

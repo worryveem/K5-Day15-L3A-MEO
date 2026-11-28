@@ -1,0 +1,24 @@
+{
+  "id": "day11",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "deterministic_decision_procedure",
+      "n": 5,
+      "wrong": 1,
+      "rate": 0.2,
+      "answer_rows": 7,
+      "source": "AGG:day11:deterministic_decision_procedure"
+    },
+    {
+      "kc_code": "lethal_trifecta",
+      "n": 6,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 10,
+      "source": "AGG:day11:lethal_trifecta"
+    }
+  ]
+}

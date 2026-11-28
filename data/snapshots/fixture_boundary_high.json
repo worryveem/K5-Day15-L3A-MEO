@@ -1,0 +1,13 @@
+{
+  "id": "fixture_boundary_high",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "concept",
+      "n": 10,
+      "wrong": 4,
+      "source": "SYN:boundary_high:concept"
+    }
+  ]
+}

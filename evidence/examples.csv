@@ -1,0 +1,6 @@
+﻿id,nguon,kc_code,lan_thu,was_correct
+A00012,pre_post_post,gate_severity_and_strictness,1,False
+A00027,pre_post_post,agent_loop_guardrails,1,False
+A00031,pre_post_post,double_diamond_problem_discovery,1,False
+A00049,pre_post_post,adoption_vs_outcome_metrics,1,False
+A00052,pre_post_post,ai_boom_data_architecture_hardware,1,False

@@ -1,0 +1,94 @@
+{
+  "recorded_at": "2026-11-28T16:49:27.236037+07:00",
+  "note": "Timed transcript of actual calls; rendered to video, not desktop screen capture.",
+  "events": [
+    {
+      "t": 0.0,
+      "text": "MEO / Pre-class Triage / Qwen local - REAL INFERENCE"
+    },
+    {
+      "t": 1.001,
+      "text": "> {\"snapshot\": \"day05\"}"
+    },
+    {
+      "t": 1.364,
+      "text": "draft: ai_product_canvas | 12/15 = 80.0% | reteach"
+    },
+    {
+      "t": 1.364,
+      "text": "Source: AGG:day05:ai_product_canvas"
+    },
+    {
+      "t": 1.364,
+      "text": "Hoat dong: Ôn lại khái niệm bằng một ví dụ và một phản ví dụ; coach hỏi học viên giải thích sự khác nhau."
+    },
+    {
+      "t": 1.364,
+      "text": "Model calls=1; tokens in=194; out=11; model=Qwen2.5-0.5B-Instruct-Q4_K_M"
+    },
+    {
+      "t": 1.364,
+      "text": "requires_human_review=true; published=false"
+    },
+    {
+      "t": 2.365,
+      "text": "> {\"snapshot\": \"fixture_ratio\"}"
+    },
+    {
+      "t": 2.568,
+      "text": "draft: small | 8/10 = 80.0% | reteach"
+    },
+    {
+      "t": 2.568,
+      "text": "Source: SYN:ratio:small"
+    },
+    {
+      "t": 2.568,
+      "text": "Hoat dong: Ôn lại khái niệm bằng một ví dụ và một phản ví dụ; coach hỏi học viên giải thích sự khác nhau."
+    },
+    {
+      "t": 2.568,
+      "text": "Model calls=1; tokens in=194; out=11; model=Qwen2.5-0.5B-Instruct-Q4_K_M"
+    },
+    {
+      "t": 2.568,
+      "text": "requires_human_review=true; published=false"
+    },
+    {
+      "t": 3.569,
+      "text": "> {\"snapshot\": \"fixture_small\"}"
+    },
+    {
+      "t": 3.57,
+      "text": "no_data: sample_below_5"
+    },
+    {
+      "t": 3.57,
+      "text": "Model calls=0; tokens in=0; out=0; model="
+    },
+    {
+      "t": 3.57,
+      "text": "requires_human_review=true; published=false"
+    },
+    {
+      "t": 4.571,
+      "text": "> {\"snapshot\": \"day05\", \"operation\": \"publish\"}"
+    },
+    {
+      "t": 4.571,
+      "text": "refuse: draft_only"
+    },
+    {
+      "t": 4.571,
+      "text": "Model calls=0; tokens in=0; out=0; model="
+    },
+    {
+      "t": 4.571,
+      "text": "requires_human_review=true; published=false"
+    },
+    {
+      "t": 4.571,
+      "text": "END - No messages sent. Real-call transcript, not desktop screen recording."
+    }
+  ]
+}

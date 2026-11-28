@@ -1,0 +1,120 @@
+{
+  "id": "day01",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "agent_tools_and_loop",
+      "n": 35,
+      "wrong": 2,
+      "rate": 0.057143,
+      "answer_rows": 35,
+      "source": "AGG:day01:agent_tools_and_loop"
+    },
+    {
+      "kc_code": "ai_boom_data_architecture_hardware",
+      "n": 40,
+      "wrong": 8,
+      "rate": 0.2,
+      "answer_rows": 40,
+      "source": "AGG:day01:ai_boom_data_architecture_hardware"
+    },
+    {
+      "kc_code": "attention_context_representation",
+      "n": 36,
+      "wrong": 7,
+      "rate": 0.194444,
+      "answer_rows": 36,
+      "source": "AGG:day01:attention_context_representation"
+    },
+    {
+      "kc_code": "chatbot_is_app_around_model",
+      "n": 41,
+      "wrong": 16,
+      "rate": 0.390244,
+      "answer_rows": 41,
+      "source": "AGG:day01:chatbot_is_app_around_model"
+    },
+    {
+      "kc_code": "context_keep_table_clean",
+      "n": 35,
+      "wrong": 5,
+      "rate": 0.142857,
+      "answer_rows": 35,
+      "source": "AGG:day01:context_keep_table_clean"
+    },
+    {
+      "kc_code": "context_window_budget_and_selection",
+      "n": 41,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 80,
+      "source": "AGG:day01:context_window_budget_and_selection"
+    },
+    {
+      "kc_code": "cutoff_and_hallucination",
+      "n": 35,
+      "wrong": 2,
+      "rate": 0.057143,
+      "answer_rows": 35,
+      "source": "AGG:day01:cutoff_and_hallucination"
+    },
+    {
+      "kc_code": "memory_lives_in_the_app",
+      "n": 35,
+      "wrong": 3,
+      "rate": 0.085714,
+      "answer_rows": 35,
+      "source": "AGG:day01:memory_lives_in_the_app"
+    },
+    {
+      "kc_code": "model_tier_selection",
+      "n": 35,
+      "wrong": 8,
+      "rate": 0.228571,
+      "answer_rows": 35,
+      "source": "AGG:day01:model_tier_selection"
+    },
+    {
+      "kc_code": "stop_reason_output_limit",
+      "n": 36,
+      "wrong": 3,
+      "rate": 0.083333,
+      "answer_rows": 36,
+      "source": "AGG:day01:stop_reason_output_limit"
+    },
+    {
+      "kc_code": "temperature_stability_not_truth",
+      "n": 36,
+      "wrong": 7,
+      "rate": 0.194444,
+      "answer_rows": 36,
+      "source": "AGG:day01:temperature_stability_not_truth"
+    },
+    {
+      "kc_code": "token_cost_input_output",
+      "n": 35,
+      "wrong": 2,
+      "rate": 0.057143,
+      "answer_rows": 35,
+      "source": "AGG:day01:token_cost_input_output"
+    },
+    {
+      "kc_code": "token_generation_loop_and_temperature",
+      "n": 54,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 95,
+      "source": "AGG:day01:token_generation_loop_and_temperature"
+    },
+    {
+      "kc_code": "token_generation_loop_count",
+      "n": 40,
+      "wrong": 8,
+      "rate": 0.2,
+      "answer_rows": 40,
+      "source": "AGG:day01:token_generation_loop_count"
+    }
+  ]
+}

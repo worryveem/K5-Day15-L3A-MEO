@@ -1,0 +1,13 @@
+{
+  "id": "fixture_monitor",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "concept",
+      "n": 20,
+      "wrong": 3,
+      "source": "SYN:monitor:concept"
+    }
+  ]
+}

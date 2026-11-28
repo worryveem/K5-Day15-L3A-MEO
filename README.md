@@ -1,163 +1,61 @@
-# Mini Hackathon AI — AI20K khoá 5 · L3
+# MEO — Pre-class Triage
 
-> **[README]** → [01-challenge-brief](01-challenge-brief.md) → [tracks/](tracks/README.md) → [02-guide](02-guide.md) → [03-rubric](03-rubric.md)
+Track A · L3A · bản chạy thử dành cho lab coach.
 
-**Tìm một chỗ đau thật của người dùng, thiết kế một giải pháp AI cho nó, rồi chứng minh bằng số.**
+Một coach chọn ngày học; hệ thống tổng hợp tín hiệu khó của nội dung, gọi AI thật để
+đề xuất hình thức ôn lại và xuất bản nháp có số liệu/nguồn, chờ coach duyệt.
 
-Bài của nhóm phải cân bằng hai nửa: **tư duy sản phẩm** (đúng người dùng, đúng chỗ đau, đáng làm) và **giải pháp AI** (thiết kế công nghệ ra sao, AI dựa vào dữ liệu và công cụ nào, chạy thật được). Ba câu phải trả lời, mỗi câu bằng số:
+**Trạng thái:** có code, bằng chứng data, 24 câu thử, 3 lượt đánh giá, mô phỏng 50 phiên,
+PDF và video demo cục bộ. Đỗ Minh Hoàng (2A202603554) làm cá nhân theo yêu cầu;
+ngoại lệ quy mô nhóm 3–5 chưa được BTC xác nhận. Chưa có người thứ hai chấm thử
+hoặc biên nhận nộp form. Reflection soạn từ phiên làm việc cần học viên đọc/xác nhận.
+Xem [CHECKPOINTS.md](CHECKPOINTS.md).
+Mọi nội dung được thực hiện sau CP4; không khẳng định đã nộp/chốt đúng hạn.
 
-1. **Pain & impact:** ai đang đau, đau thế nào, bao nhiêu người, mỗi tháng mất bao nhiêu?
-2. **Giải pháp AI:** AI quyết định gì, dựa trên dữ liệu và công cụ nào, chọn workflow hay agent và vì sao, chặn rủi ro ở đâu, người duyệt ở đâu? Bản chạy thử phải gọi AI thật.
-3. **Đánh giá & chi phí:** giải pháp đúng được bao nhiêu trên bộ câu thử? Dùng thật ở quy mô thật của sản phẩm thì tốn bao nhiêu mỗi tháng?
+## Chạy trên Windows
 
-- Nhóm **3–5 người**, tự ghép, bầu một đội trưởng.
-- Khoảng **10 giờ làm thật**: chiều tối Thứ Sáu 27/11 và sáng Thứ Bảy 28/11.
-- **6 track:** A EdTech (chính khoá AI20K) · B Y tế · C Du lịch · D Thương mại điện tử · E Tài chính · F Làn khác (lĩnh vực bất kỳ, có insight từ người dùng thật).
-- BTC **không cấp API key**. Nhóm dùng gói miễn phí hoặc tài khoản của nhóm.
-- Mọi kỹ thuật cần dùng, nhóm đã học trong 15 ngày giai đoạn 1. [02-guide.md](02-guide.md) chỉ rõ bước nào ôn lại ngày nào.
+1. Python 3.10 trở lên. Ở terminal thứ nhất: `powershell -File scripts/start-model.ps1`.
+   Lần đầu tải runtime llama.cpp và model Qwen khoảng 500 MB; không cần API key.
+2. Terminal thứ hai: `Copy-Item .env.example .env` (chỉ khi chưa có `.env`).
+3. `python run.py`, nhập `{"snapshot":"day05"}`. Để thoát: hai dòng trống.
 
----
+Chỉ gọi model tại `127.0.0.1:8765`, không kết nối LMS/Discord hoặc gửi thông báo.
+Nếu không bật model, lời gọi thật báo lỗi; không tự chuyển sang giả rồi báo thành công.
 
-## Đọc theo thứ tự này
+## Kiểm và đo
 
-| # | File | Đọc khi nào | Trong đó có gì |
-|---|---|---|---|
-| 1 | **README.md** *(file này)* | Đầu buổi Zoom | Tổng quan · checkpoint · chấm điểm · luật |
-| 2 | [01-challenge-brief.md](01-challenge-brief.md) | Lúc chọn track | Đề bài: bối cảnh, 6 track, 7 hạng mục bắt buộc, dữ liệu |
-| 3 | [tracks/](tracks/README.md): **file của track nhóm chọn** | Ngay sau file 2 | Bối cảnh · người dùng · định hướng ý tưởng · data · công cụ gợi ý |
-| 4 | [**02-guide.md**](02-guide.md) | **Mở suốt hai ngày** | Làm từng bước: câu hỏi phải trả lời → làm gì → ra file nào → nộp mốc nào |
-| 5 | [03-rubric.md](03-rubric.md) | Trước mỗi checkpoint | Chấm từng phần thế nào |
+```powershell
+python run.py check
+python run.py eval --try
+python run.py eval
+python scripts/grade_runs.py eval/run-4.csv
+python run.py score eval/run-4.csv
+python run.py simulate --rate-from eval/run-3.csv
+python -m unittest discover -s tests -v
+python scripts/verify_submission.py
+```
 
-Đi kèm:
-- [starter-repo/](starter-repo/README.md): khung repo nộp bài. Có sẵn thư mục, file mẫu, và lệnh `run.py` chạy bộ câu thử và mô phỏng chi phí.
-- [data/](01-challenge-brief.md#data): dữ liệu BTC cấp cho track A (EdTech). Track B–F nhóm tự tìm data.
-- [further-reading/](further-reading/README.md): JTBD, phỏng vấn người dùng, HAX, PAIR, bảng giá model.
+Tên run-4 chỉ đúng khi chưa có lượt mới hơn; dùng tên thực tế do lệnh eval in ra.
+Không chấm đè hay sửa output/token của lượt cũ. `check` còn cảnh báo quy mô một người
+so với yêu cầu nhóm 3–5; TEAMS.md giữ đúng thông tin Đỗ Minh Hoàng đã cung cấp.
 
----
+## Kết quả thật
 
-<a id="checkpoint"></a>
-## CHECKPOINT
+- 424/2.478 câu lần đầu sai (17,11%); 73/123 người có câu hợp lệ có ít nhất một câu sai.
+- 24 câu thử: 12 thường, 10 khó, 2 từ chối; 12 câu dựa trên thống kê data thật.
+- v1: 6/24 → v2: 6/24 → v3: 18/24. **Chưa đạt chuẩn 80%.**
+- Qwen2.5-0.5B-Instruct-Q4_K_M chạy CPU, token đọc trực tiếp từ usage API.
+- 50 phiên mô phỏng, seed 42; chưa phải nghiên cứu với người dùng hay kiểm định học tập.
 
-**Mỗi checkpoint, đội trưởng nộp 1 lần qua link nộp, thay cả nhóm**, cả 4 mốc dùng cùng một mã học viên.
-- Đúng hạn và đủ phần → đủ điểm mốc. Muộn hoặc thiếu → 0 điểm mốc đó.
-- Vẫn nộp phần đã có và khai thật phần còn thiếu.
-- Tự soát trước khi nộp: bước guide ghi ở từng mốc.
+## Tài liệu
 
-### CP1 · 17:00 Thứ Sáu 27/11 · 3 điểm
+[Canvas](canvas.md) · [Spec](spec.md) · [Bằng chứng](evidence/summary.md) ·
+[Đánh giá](eval/README.md) · [Chi phí](cost/cost-estimate.md) ·
+[Slide PDF](demo-slides.pdf) · [Kịch bản demo](slides/outline.md) · [Dùng AI](docs/ai-usage.md).
 
-- `TEAMS.md` điền đủ thành viên + mã học viên, **đúng format** (đội trưởng ở dòng 1).
-- Track (A–F) + bài toán của nhóm trong 1–2 câu: ai, đang làm gì, vướng ở đâu. Không viết chữ AI. Track F kèm thẻ đề.
-- Lát cắt dự kiến (1 câu).
-- Canvas 7 dòng (`canvas.md`).
-- Link repo GitHub công khai, mở được bằng cửa sổ ẩn danh.
+Repo đích đã cấu hình: https://github.com/worryveem/K5-Day15-L3A-MEO .
+Gói nộp sạch được tạo bằng `python scripts/package_submission.py`, loại dữ liệu BTC nguyên bản,
+runtime, `.env` và tài liệu đề. Không dùng `git add -A` trên bản đề gốc để đóng gói.
 
-Tự soát: [guide 1.4](02-guide.md#b1-4) · **Link nộp CP1:** `________` *(BTC cập nhật)*
-
-### CP2 · 19:30 Thứ Sáu 27/11 · 4 điểm
-
-- Canvas cập nhật + 1–3 dòng "đã đổi gì so với CP1".
-- Nguồn bằng chứng đang làm (đào data / phỏng vấn / khảo sát) và đã làm đến đâu.
-- Link `spec.md`, trong §4 có sơ đồ kiến trúc giải pháp.
-- Link `eval/benchmark.csv`, ≥10 câu thử. Đã có `eval/metric_spec.yaml` và `data/DATA_CARD.md` bản đầu.
-- **Chuẩn "đạt" bằng số**, chép từ `spec.md` §7. **Chốt tại mốc này, không sửa về sau.**
-- Bản chạy thử dạng khung: `python run.py` đi hết luồng với AI giả.
-
-Tự soát: [guide 2.5](02-guide.md#b2-5) · **Link nộp CP2:** `________` *(BTC cập nhật)*
-
-### CP3 · 10:00 Thứ Bảy 28/11 · 4 điểm
-
-- Bằng chứng pain đạt ngưỡng ở ≥1 nguồn + ≥5 trích dẫn / ví dụ nguyên văn. Link `evidence/summary.md`.
-- Bộ câu thử 20–30 câu: ≥5 câu `kho`, ≥2 câu `tu_choi`.
-- **Video 30 giây:** bản chạy thử gọi AI thật. YouTube để "Không công khai", hoặc Google Drive để "Bất kỳ ai có đường liên kết". Mở thử bằng cửa sổ ẩn danh.
-- Kết quả lượt 1 (x/N câu đạt) + run ID.
-- Link `spec.md` đã có §0–§7.
-- Phần chưa xong, nếu có.
-
-Tự soát: [guide 3.4](02-guide.md#b3-4) · **Link nộp CP3:** `________` *(BTC cập nhật)*
-
-### CP4 · 14:30 Thứ Bảy 28/11 · 4 điểm
-
-- Phòng demo + link repo.
-- Tích 7 hạng mục bắt buộc đã có ([01-challenge-brief](01-challenge-brief.md#7-hang-muc)).
-- Kết quả lượt 1 → lượt 2 (ví dụ 14/24 → 18/24).
-- Chi phí / task thành công ở kịch bản cơ sở, kèm tên model.
-- `demo-slides.pdf` ở thư mục gốc repo + link video demo dự phòng.
-- Phần chưa xong, nếu có.
-
-Tự soát: [guide 4.4](02-guide.md#b4-4) · **Link nộp CP4:** `________` *(BTC cập nhật)*
-
-### Hạn chót · 23:59 Thứ Bảy 28/11 · không nộp form
-
-Khoá repo bản cuối:
-- Sửa theo góp ý ở buổi demo, mọi thay đổi sau 14:30 ghi vào `spec.md` §10.
-- Mỗi người 1 file `reflection/`.
-
-Hướng dẫn: [guide 5.3](02-guide.md#b5-3).
-
----
-
-## Lịch hai ngày
-
-| Khi nào | Ở đâu | Việc |
-|---|---|---|
-| Sáng Thứ Sáu 27/11 | Zoom | Khai mạc. **Sau buổi:** ghép nhóm · chọn track · nháp Canvas · hẹn người phỏng vấn / gửi khảo sát |
-| 16:00–19:30 Thứ Sáu 27/11 | L3A: H209 + H210 · L3B: C401 | Làm tại lớp · **CP1 17:00** · **CP2 19:30** |
-| Tối Thứ Sáu → 10:00 Thứ Bảy 28/11 | Nhóm tự làm | Nối model thật, nên xong trước khi ngủ · **CP3 10:00**. Sáng Thứ Bảy không có lớp |
-| 14:00 Thứ Bảy 28/11 | L3A: H209 + H210 + H201 · L3B: C401 + E403 | Vào phòng · **CP4 14:30** |
-| 14:30–16:00 | Theo zone | **Demo Zone:** mọi nhóm demo trong zone của mình |
-| 16:00–18:00 | Cả phòng | **Demo Phòng:** các nhóm top của mỗi zone demo trước cả phòng |
-| 23:59 Thứ Bảy 28/11 | — | **Hạn chót** |
-
----
-
-## Chấm điểm
-
-**100 = 15 điểm nộp (4 checkpoint) + 85 điểm chấm bài + 5 điểm bonus**, tổng tối đa 100.
-
-| Phần | Điểm |
-|---|---|
-| Bằng chứng pain (data / phỏng vấn / khảo sát) | 14 |
-| Impact có số | 11 |
-| **Giải pháp AI: thiết kế + bản chạy thử** | **16** |
-| Định nghĩa "tốt": bộ câu thử + metric | 14 |
-| Báo cáo đánh giá | 8 |
-| Mô phỏng chi phí khi dùng thật | 12 |
-| Slide & demo | 10 |
-| *Bonus:* người dùng thử | +5 |
-
-- **Không xét giải** nếu thiếu: bản chạy thử gọi AI thật · bằng chứng pain ≥1 nguồn · bộ câu thử ≥20 câu có % đạt · slide PDF.
-- **Kết quả thấp mà trung thực vẫn được đủ điểm.** Số bị sửa hoặc giấu (ví dụ đổi chuẩn "đạt" sau CP2, bỏ câu thử trượt) → phần đó 0 điểm.
-- Chi tiết từng tiêu chí: [03-rubric.md](03-rubric.md).
-
-## Thể thức và giải
-
-Công bố sau.
-
----
-
-## Luật chung
-
-1. **Dùng AI để build thoải mái**, nhưng mỗi người phải giải thích được phần có tên mình. Không giải thích được thì phần đó 0 điểm. Ghi 2–3 dòng "dùng AI vào việc gì" trong `docs/ai-usage.md`.
-2. **Chuẩn "đạt" chốt tại CP2**, giữ nguyên đến hạn chót.
-3. **Sau CP4** được sửa code, báo cáo, slide, và ghi changelog (`spec.md` §10). **Không** sửa chuẩn "đạt", câu thử trong bộ, số liệu bằng chứng, kết quả các lượt đã chạy. Chạy thêm thì ghi thành lượt mới.
-4. **Giải** xét trên bản CP4 + phần demo. **Điểm lab** chấm trên commit cuối trước 23:59 Thứ Bảy 28/11.
-5. **Đổi track** được trước CP2: báo lab coach và ghi trong lần nộp CP2. Sau CP2 chỉ được thu hẹp lát cắt.
-6. **Không commit API key** (để trong `.env`). Repo có API key hoặc dữ liệu cá nhân thật → **trừ 10 điểm**, gỡ ngay. Thông tin thành viên trong `TEAMS.md` là bắt buộc, không tính vào lỗi này. Luật dùng dữ liệu: [01-challenge-brief → Dữ liệu](01-challenge-brief.md#data).
-
-## Nộp bài
-
-1. **Tạo repo công khai, chép thư mục [starter-repo/](starter-repo/README.md) vào.**
-2. **Tên repo:** `K5-Day15-<lớp>-<tên nhóm>`, ví dụ `K5-Day15-L3A-StudyPulse`. Tên nhóm viết liền, không dấu.
-3. **Kiểm công khai:** mở link repo bằng cửa sổ ẩn danh, mở được mới đúng.
-4. **`TEAMS.md` ở thư mục gốc repo:** ghi đầy đủ thành viên, mã học viên, vai trò, phần việc, theo đúng mẫu có sẵn trong [starter-repo/TEAMS.md](starter-repo/TEAMS.md). **Khi chấm và đánh giá, BTC quét file này để ghép điểm cho từng người, nên phải làm đúng format.** Kiểm bằng `python run.py check`.
-
-## Kẹt thì hỏi ai
-
-- Tại lớp (chiều Thứ Sáu, buổi demo Thứ Bảy): **lab coach của zone**.
-- Ngoài giờ lớp, kể cả sáng Thứ Bảy: kênh hỗ trợ, BTC thông báo lúc khai mạc.
-- Kẹt kỹ thuật quá **20 phút** thì hỏi ngay, đừng ngồi một mình.
-- Câu hỏi hay gặp: [02-guide → Hỏi nhanh](02-guide.md#hoi-nhanh).
-
----
-
-**Đọc tiếp:** [01-challenge-brief.md](01-challenge-brief.md) → chọn track ở [tracks/](tracks/README.md) → làm theo [02-guide.md](02-guide.md).
+Kết luận hiện tại: **ITERATE**. Cần kiểm với coach xem việc này có cần AI hơn một quy tắc
+đơn giản không; chưa có bằng chứng tiết kiệm thời gian hoặc cải thiện kết quả học.

@@ -1,0 +1,19 @@
+{
+  "id": "fixture_ratio",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "large",
+      "n": 100,
+      "wrong": 30,
+      "source": "SYN:ratio:large"
+    },
+    {
+      "kc_code": "small",
+      "n": 10,
+      "wrong": 8,
+      "source": "SYN:ratio:small"
+    }
+  ]
+}

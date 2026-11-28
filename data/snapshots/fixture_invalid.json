@@ -1,0 +1,13 @@
+{
+  "id": "fixture_invalid",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "concept",
+      "n": 5,
+      "wrong": 6,
+      "source": "SYN:invalid:concept"
+    }
+  ]
+}

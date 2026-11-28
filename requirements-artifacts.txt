@@ -1,0 +1,5 @@
+# Only needed to regenerate the PDF/video artifacts; core prototype is standard-library Python.
+reportlab
+Pillow
+imageio-ffmpeg
+PyMuPDF

@@ -1,0 +1,2 @@
+# Preserve exact artifact/freeze bytes across Windows and Linux checkouts.
+* -text

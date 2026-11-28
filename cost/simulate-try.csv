@@ -1,0 +1,11 @@
+﻿run_id,session,persona,turns,inputs,model,model_calls,tool_calls,tokens_in,tokens_out,latency_s,error,tokens_by_model
+simulate-try@20261128-164123,S001,coach_thuong_xuyen,1,"{""snapshot"": ""day01""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.36,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S002,coach_thuong_xuyen,1,"{""snapshot"": ""day08""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,11,0.255,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 11}}"
+simulate-try@20261128-164123,S003,coach_it_buoi,1,"{""snapshot"": ""day13""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.229,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S004,coach_it_buoi,1,"{""snapshot"": ""day13""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.144,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S005,day_lead,1,"{""snapshot"": ""day03""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.231,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S006,coach_thuong_xuyen,1,"{""snapshot"": ""day02""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.233,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S007,coach_it_buoi,1,"{""snapshot"": ""day04""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,11,0.242,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 11}}"
+simulate-try@20261128-164123,S008,coach_it_buoi,1,"{""snapshot"": ""day10""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.239,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"
+simulate-try@20261128-164123,S009,coach_it_buoi,1,"{""snapshot"": ""day04""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,11,0.266,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 11}}"
+simulate-try@20261128-164123,S010,coach_thuong_xuyen,1,"{""snapshot"": ""fixture_monitor""}",Qwen2.5-0.5B-Instruct-Q4_K_M,1,2,194,10,0.231,,"{""Qwen2.5-0.5B-Instruct-Q4_K_M"": {""in"": 194, ""out"": 10}}"

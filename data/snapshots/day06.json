@@ -1,0 +1,112 @@
+{
+  "id": "day06",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "batch_rules_beyond_schema",
+      "n": 7,
+      "wrong": 4,
+      "rate": 0.571429,
+      "answer_rows": 7,
+      "source": "AGG:day06:batch_rules_beyond_schema"
+    },
+    {
+      "kc_code": "document_identity_and_effective_date",
+      "n": 16,
+      "wrong": 1,
+      "rate": 0.0625,
+      "answer_rows": 21,
+      "source": "AGG:day06:document_identity_and_effective_date"
+    },
+    {
+      "kc_code": "fact_ledger_recall_by_doc_type",
+      "n": 7,
+      "wrong": 1,
+      "rate": 0.142857,
+      "answer_rows": 7,
+      "source": "AGG:day06:fact_ledger_recall_by_doc_type"
+    },
+    {
+      "kc_code": "gate_severity_and_strictness",
+      "n": 10,
+      "wrong": 2,
+      "rate": 0.2,
+      "answer_rows": 14,
+      "source": "AGG:day06:gate_severity_and_strictness"
+    },
+    {
+      "kc_code": "hybrid_search_needs_validity_filter",
+      "n": 7,
+      "wrong": 2,
+      "rate": 0.285714,
+      "answer_rows": 7,
+      "source": "AGG:day06:hybrid_search_needs_validity_filter"
+    },
+    {
+      "kc_code": "label_agreement_beyond_raw_percent",
+      "n": 7,
+      "wrong": 6,
+      "rate": 0.857143,
+      "answer_rows": 7,
+      "source": "AGG:day06:label_agreement_beyond_raw_percent"
+    },
+    {
+      "kc_code": "lineage_trace_to_source",
+      "n": 7,
+      "wrong": 4,
+      "rate": 0.571429,
+      "answer_rows": 7,
+      "source": "AGG:day06:lineage_trace_to_source"
+    },
+    {
+      "kc_code": "more_data_amplifies_stale_copies",
+      "n": 8,
+      "wrong": 6,
+      "rate": 0.75,
+      "answer_rows": 8,
+      "source": "AGG:day06:more_data_amplifies_stale_copies"
+    },
+    {
+      "kc_code": "quasi_identifier_reidentification",
+      "n": 7,
+      "wrong": 5,
+      "rate": 0.714286,
+      "answer_rows": 7,
+      "source": "AGG:day06:quasi_identifier_reidentification"
+    },
+    {
+      "kc_code": "raw_clean_serve_layers",
+      "n": 7,
+      "wrong": 5,
+      "rate": 0.714286,
+      "answer_rows": 7,
+      "source": "AGG:day06:raw_clean_serve_layers"
+    },
+    {
+      "kc_code": "silent_data_failure_cascade",
+      "n": 8,
+      "wrong": 1,
+      "rate": 0.125,
+      "answer_rows": 8,
+      "source": "AGG:day06:silent_data_failure_cascade"
+    },
+    {
+      "kc_code": "silent_extraction_failures",
+      "n": 7,
+      "wrong": 1,
+      "rate": 0.142857,
+      "answer_rows": 7,
+      "source": "AGG:day06:silent_extraction_failures"
+    },
+    {
+      "kc_code": "storage_by_query_shape",
+      "n": 7,
+      "wrong": 3,
+      "rate": 0.428571,
+      "answer_rows": 7,
+      "source": "AGG:day06:storage_by_query_shape"
+    }
+  ]
+}

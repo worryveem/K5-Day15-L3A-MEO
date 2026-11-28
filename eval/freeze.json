@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-11-28T16:37:45.622863+07:00",
+  "late_cp2": true,
+  "note": "Created after CP2 deadline, not a claim of on-time submission. No evaluation existed before freeze.",
+  "files": {
+    "eval/benchmark.csv": "489d045ed4aa54f9f69a64b0bcb4d7a34ebf6d47f54dc20e35779143fc33944f",
+    "eval/metric_spec.yaml": "b966fdfb978e780f34f1f70f3f55183c228f6da4fba0115a747b86ddef0e77d7"
+  }
+}

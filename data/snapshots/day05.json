@@ -1,0 +1,112 @@
+{
+  "id": "day05",
+  "kind": "aggregate_real",
+  "window": "2026-11-05/2026-11-25",
+  "source": "BTC preclass/answers.csv; scripts/mine_evidence.py",
+  "candidates": [
+    {
+      "kc_code": "ai_eval_spec_from_prd",
+      "n": 15,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_eval_spec_from_prd"
+    },
+    {
+      "kc_code": "ai_four_path_behavior",
+      "n": 15,
+      "wrong": 3,
+      "rate": 0.2,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_four_path_behavior"
+    },
+    {
+      "kc_code": "ai_product_canvas",
+      "n": 15,
+      "wrong": 12,
+      "rate": 0.8,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_product_canvas"
+    },
+    {
+      "kc_code": "ai_requirement_outcome_threshold_fallback",
+      "n": 15,
+      "wrong": 1,
+      "rate": 0.066667,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_requirement_outcome_threshold_fallback"
+    },
+    {
+      "kc_code": "ai_uncertainty_layers",
+      "n": 15,
+      "wrong": 7,
+      "rate": 0.466667,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_uncertainty_layers"
+    },
+    {
+      "kc_code": "ai_vs_rule_software_behavior",
+      "n": 15,
+      "wrong": 4,
+      "rate": 0.266667,
+      "answer_rows": 15,
+      "source": "AGG:day05:ai_vs_rule_software_behavior"
+    },
+    {
+      "kc_code": "autonomy_by_confidence_and_error_cost",
+      "n": 30,
+      "wrong": 0,
+      "rate": 0.0,
+      "answer_rows": 43,
+      "source": "AGG:day05:autonomy_by_confidence_and_error_cost"
+    },
+    {
+      "kc_code": "confidence_aware_presentation",
+      "n": 15,
+      "wrong": 1,
+      "rate": 0.066667,
+      "answer_rows": 15,
+      "source": "AGG:day05:confidence_aware_presentation"
+    },
+    {
+      "kc_code": "error_distribution_over_aggregate",
+      "n": 15,
+      "wrong": 3,
+      "rate": 0.2,
+      "answer_rows": 15,
+      "source": "AGG:day05:error_distribution_over_aggregate"
+    },
+    {
+      "kc_code": "feedback_signal_types",
+      "n": 15,
+      "wrong": 8,
+      "rate": 0.533333,
+      "answer_rows": 15,
+      "source": "AGG:day05:feedback_signal_types"
+    },
+    {
+      "kc_code": "human_reviewer_role_design",
+      "n": 15,
+      "wrong": 6,
+      "rate": 0.4,
+      "answer_rows": 15,
+      "source": "AGG:day05:human_reviewer_role_design"
+    },
+    {
+      "kc_code": "threshold_by_error_cost",
+      "n": 15,
+      "wrong": 5,
+      "rate": 0.333333,
+      "answer_rows": 15,
+      "source": "AGG:day05:threshold_by_error_cost"
+    },
+    {
+      "kc_code": "trust_calibration_levers",
+      "n": 15,
+      "wrong": 5,
+      "rate": 0.333333,
+      "answer_rows": 15,
+      "source": "AGG:day05:trust_calibration_levers"
+    }
+  ]
+}

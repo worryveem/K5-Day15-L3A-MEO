@@ -1,0 +1,19 @@
+{
+  "id": "fixture_tie_count",
+  "kind": "synthetic",
+  "seed": 42,
+  "candidates": [
+    {
+      "kc_code": "alpha",
+      "n": 10,
+      "wrong": 5,
+      "source": "SYN:tie_count:alpha"
+    },
+    {
+      "kc_code": "beta",
+      "n": 20,
+      "wrong": 10,
+      "source": "SYN:tie_count:beta"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+sessions: 50
+seed: 42
+users:
+  low: 2
+  base: 8
+  high: 16
+  source: "Tự ước tính số coach sử dụng, không lấy 721 học viên làm số coach; chưa có roster/khảo sát xác nhận."
+personas:
+  - name: coach_it_buoi
+    share: 0.5
+    uses_per_month: 4
+    turns_per_session: 1
+    source: "Tự ước tính: coach phụ trách 1 buổi/tuần; cần kiểm lại với người dùng."
+    types: [thuong]
+  - name: coach_thuong_xuyen
+    share: 0.3
+    uses_per_month: 8
+    turns_per_session: 1
+    source: "Tự ước tính: coach phụ trách 2 buổi/tuần; cần kiểm lại với người dùng."
+    types: [thuong, kho]
+  - name: day_lead
+    share: 0.2
+    uses_per_month: 16
+    turns_per_session: 1
+    source: "Tự ước tính: day lead xem nhiều ngày; cần kiểm lại với người dùng."
+    types: [thuong, kho]
+prices:
+  - model: Qwen2.5-0.5B-Instruct-Q4_K_M
+    input: 0
+    output: 0
+    source: "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF ; xem 28/11/2026; local API không tính tiền token. Điện, máy và thời gian duyệt tính riêng trong cost-estimate.md."
+  - model: gpt-5.4-nano
+    input: 0.20
+    output: 1.25
+    source: "https://developers.openai.com/api/docs/models/gpt-5.4-nano ; xem 28/11/2026; chỉ là kịch bản giá, chưa chạy model này."
+  - model: gpt-5.4-mini
+    input: 0.75
+    output: 4.50
+    source: "https://developers.openai.com/api/docs/models/gpt-5.4-mini ; xem 28/11/2026; chỉ là kịch bản giá, chưa chạy model này."
