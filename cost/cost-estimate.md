@@ -10,9 +10,11 @@
 
 ## 2. Kết quả mô phỏng
 
-File `cost/simulate-1.csv`, run ID `simulate-1@20261128-164125`: **50 phiên, seed 42**,
+Lệnh: `python run.py simulate --rate-from eval/run-2.csv`.
+File `cost/simulate-2.csv`: **50 phiên, seed 42**,
 45 phiên gọi model; 5 phiên trả kết quả từ bước kiểm dữ liệu; không lỗi kỹ thuật.
-Token lấy trực tiếp từ usage API, log trong `traces/simulate-1.jsonl`.
+Token lấy trực tiếp từ usage API, log trong `traces/simulate-2.jsonl`;
+bảng tự sinh tại `cost/simulate-2-summary.md` dùng đúng tỷ lệ lượt 2 (25%).
 
 | Model / đơn giá | USD/phiên | USD/task thành công | USD/tháng thấp | USD/tháng cơ sở | USD/tháng cao | USD/người/tháng cơ sở |
 |---|---:|---:|---:|---:|---:|---:|

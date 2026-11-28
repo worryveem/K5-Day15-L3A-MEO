@@ -112,7 +112,8 @@ Chưa đạt 80%; người thứ hai chấm 5 output chưa làm. eval/README.md 
 
 ## §8. Chi phí khi dùng thật
 
-50 phiên `simulate-1.csv`, seed 42, đo token trên Qwen local cấu hình v3.
+50 phiên `simulate-2.csv`, seed 42, chạy `python run.py simulate --rate-from eval/run-2.csv`,
+đo token trên Qwen local cấu hình v3.
 Bảng chính trong `cost/cost-estimate.md` dùng tỷ lệ lượt 2 là 6/24 (25%), cùng model;
 bảng tự sinh/slide dùng lượt bổ sung 3 là 18/24 (75%), được ghi riêng.
 Ba kịch bản 2/8/16 coach và persona 4/8/16 lượt/tháng là tự ước tính.
